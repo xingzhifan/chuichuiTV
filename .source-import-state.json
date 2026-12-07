@@ -36,10 +36,6 @@
       "removedAt": "2026-11-17",
       "onlineStreak": 2
     },
-    "https://iqiyizyapi.com/api.php/provide/vod": {
-      "removedAt": "2026-11-17",
-      "onlineStreak": 2
-    },
     "https://huyazy.net/api.php/provide/vod": {
       "removedAt": "2026-11-24",
       "onlineStreak": 2
@@ -47,6 +43,10 @@
     "https://zuidazy.me/api.php/provide/vod": {
       "onlineStreak": 2,
       "removedAt": "2026-12-04"
+    },
+    "https://iqiyizyapi.com/api.php/provide/vod": {
+      "removedAt": "2026-12-07",
+      "onlineStreak": 0
     }
   },
   "blocked": {
