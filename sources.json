@@ -10,11 +10,6 @@
     "type": "maccms"
   },
   {
-    "api": "https://zuidazy.me/api.php/provide/vod",
-    "name": "最大资源站",
-    "type": "maccms"
-  },
-  {
     "api": "https://api.niuniuzy.me/api.php/provide/vod",
     "name": "牛牛资源",
     "type": "maccms"
@@ -77,11 +72,6 @@
   {
     "api": "https://jyzyapi.com/provide/vod",
     "name": "金鹰资源站",
-    "type": "maccms"
-  },
-  {
-    "api": "https://api.maoyanapi.top/api.php/provide/vod",
-    "name": "猫眼资源",
     "type": "maccms"
   },
   {
