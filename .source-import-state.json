@@ -46,11 +46,11 @@
     },
     "https://zuidazy.me/api.php/provide/vod": {
       "removedAt": "2026-12-19",
-      "onlineStreak": 1
+      "onlineStreak": 2
     },
     "https://api.maoyanapi.top/api.php/provide/vod": {
       "removedAt": "2026-12-19",
-      "onlineStreak": 1
+      "onlineStreak": 2
     }
   },
   "blocked": {
