@@ -10,6 +10,11 @@
     "name": "无尽资源站"
   },
   {
+    "api": "https://zuidazy.me/api.php/provide/vod",
+    "type": "maccms",
+    "name": "最大资源站"
+  },
+  {
     "api": "https://api.niuniuzy.me/api.php/provide/vod",
     "type": "maccms",
     "name": "牛牛资源"
